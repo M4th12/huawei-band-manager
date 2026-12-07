@@ -60,4 +60,4 @@ Poi compila con:
 
 ## Crediti
 
-- Logica di gestione bande LTE e calcolo eNB ID/LTE Italy basata sullo script `v5.0` di **Miononno**.
+- Logica di gestione bande LTE e calcolo eNB ID/LTE Italy basata sullo [script](https://miononno.it/files/HUAWEI/latest/v5.0.min.js) `v5.0` di [Miononno](https://youtube.com/@miononno).
